@@ -26,7 +26,7 @@ I am a second-year combined M.S./Ph.D. student at Sungkyunkwan University (SKKU)
 <div class='paper-box-text' markdown="1">
 
 - <strong>Block Recursive Transformers for Structured Parameter Sharing </strong> <br> EMNLP 2026 Findings <br> <strong><span style="color:blue">Josep Marques</span></strong>, HyunYoung Cho, Youngeun Kim, Youjia Zhang, Aecheon Jung, Kyuhong Shim and Sungeun Hong<br>
-  <a class="btn btn--small" href="https://aim-skku.github.io/BRT/" target="_blank" rel="noopener noreferrer">Project Page</a>
+  <a class="btn btn--small" href="https://aim-skku.github.io/BRT/" target="_blank" rel="noopener noreferrer">Project Page</a> <a class="btn btn--small" href="https://arxiv.org/abs/2610.24998" target="_blank" rel="noopener noreferrer">arXiv</a>
 
 </div>
 
