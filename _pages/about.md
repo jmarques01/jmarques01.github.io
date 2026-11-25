@@ -46,7 +46,7 @@ I’m a curious person and like to read and learn about things beyond Embodied A
 
 # 🎖 Honors and Awards
 - *2026.09 - Present*: Recipient of the <strong>BK21 Scholarship</strong>.
-- *2025.09*: Selected as <strong>a recipient of the Sungkyunkwan University STEM Scholarship</strong>.
+- *2025.09 - Present*: Recipient of the <strong>Sungkyunkwan University STEM Scholarship</strong>.
 - *2023.05*: <strong>Asti Challenge Winner</strong>, National Mobile Robotics Competition.
 - *2023.05*: <strong>Talent Awards Castellón Winner</strong> with the project "Aquatic Robot for Marine Decontamination".
 
