@@ -12,6 +12,8 @@ redirect_from:
 
 I am a second-year combined M.S./Ph.D. student at Sungkyunkwan University (SKKU), South Korea, advised by <a href='https://www.csehong.com/'>Prof. Sungeun Hong</a> in the Artificial Intelligence and Media Lab (<a href='https://aim.skku.edu/home'>AIM Lab</a>). My research focuses on Robot Learning. I am particularly interested in topics such as Model Adaptation, Failure Recovery, and Efficient VLA design.
 
+I’m a curious person and like to read and learn about things beyond Embodied AI. From time to time, you’ll also find me working on Efficient AI topics.
+
 <strong><span style="color:#0b5ed7;">I am always open to discussing new ideas and external collaborations in these or other related topics.</span></strong> Feel free to contact me by email or LinkedIn.
 
 
@@ -43,6 +45,7 @@ I am a second-year combined M.S./Ph.D. student at Sungkyunkwan University (SKKU)
 - *2022.09 - 2025.08*: <strong>H2020-El Peacetolero: El-Peacetolero Embedded Electronic solutions for Polymer Innovative Scanning Tools using Light Emitting devices for diagnostic Routines</strong> <br> Funded by the European Commission <br> Designed a 2D interface for robot teleoperation and testing, conducted navigation trials at Hospital Provincial de Castellón, and developed low-level motor control for the robot.
 
 # 🎖 Honors and Awards
+- *2026.09 - Present*: Recipient of the <strong>BK21 Scholarship</strong>.
 - *2025.09*: Selected as <strong>a recipient of the Sungkyunkwan University STEM Scholarship</strong>.
 - *2023.05*: <strong>Asti Challenge Winner</strong>, National Mobile Robotics Competition.
 - *2023.05*: <strong>Talent Awards Castellón Winner</strong> with the project "Aquatic Robot for Marine Decontamination".
