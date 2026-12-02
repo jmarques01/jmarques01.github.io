@@ -20,6 +20,7 @@ I’m a curious person and like to read and learn about things beyond Embodied A
 
 # 🔥 News
 
+- 2026.12: 📄 New preprint: <a href='https://arxiv.org/abs/2612.01526'>ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models</a> is now available on arXiv.
 - 2026.08: 🎉🎉 One paper is accepted to EMNLP 2026 Findings.
 
 # 📝 Publications 
@@ -29,6 +30,15 @@ I’m a curious person and like to read and learn about things beyond Embodied A
 
 - <strong>Block Recursive Transformers for Structured Parameter Sharing </strong> <br> EMNLP 2026 Findings <br> <strong><span style="color:blue">Josep Marques</span></strong>, HyunYoung Cho, Youngeun Kim, Youjia Zhang, Aecheon Jung, Kyuhong Shim and Sungeun Hong<br>
   <a class="btn btn--small" href="https://aim-skku.github.io/BRT/" target="_blank" rel="noopener noreferrer">Project Page</a> <a class="btn btn--small" href="https://arxiv.org/abs/2610.24998" target="_blank" rel="noopener noreferrer">arXiv</a>
+
+</div>
+
+# 📑 Preprints
+<span style="font-size: smaller;">Equal contribution are denoted by *</span>
+<div class='paper-box-text' markdown="1">
+
+- <strong>ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models</strong> <br> Under review <br> <strong><span style="color:blue">Josep Marques*</span></strong>, Aecheon Jung*, Woohyeok Bang, Soyun Choi, Seunggyu Kim, Taekyung Kim, Sunwoo Lee and Sungeun Hong<br>
+  <a class="btn btn--small" href="https://aim-skku.github.io/ProLA/" target="_blank" rel="noopener noreferrer">Project Page</a> <a class="btn btn--small" href="https://arxiv.org/abs/2612.01526" target="_blank" rel="noopener noreferrer">arXiv</a>
 
 </div>
 
