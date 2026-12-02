@@ -37,7 +37,7 @@ I’m a curious person and like to read and learn about things beyond Embodied A
 <span style="font-size: smaller;">Equal contribution are denoted by *</span>
 <div class='paper-box-text' markdown="1">
 
-- <strong>ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models</strong> <br> Under review <br> <strong><span style="color:blue">Josep Marques*</span></strong>, Aecheon Jung*, Woohyeok Bang, Soyun Choi, Seunggyu Kim, Taekyung Kim, Sunwoo Lee and Sungeun Hong<br>
+- <strong>ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models</strong> <br> Under review <br> <strong><span style="color:blue">Josep Marques<sup>&#42;</sup></span></strong>, Aecheon Jung<sup>&#42;</sup>, Woohyeok Bang, Soyun Choi, Seunggyu Kim, Taekyung Kim, Sunwoo Lee and Sungeun Hong<br>
   <a class="btn btn--small" href="https://aim-skku.github.io/ProLA/" target="_blank" rel="noopener noreferrer">Project Page</a> <a class="btn btn--small" href="https://arxiv.org/abs/2612.01526" target="_blank" rel="noopener noreferrer">arXiv</a>
 
 </div>
