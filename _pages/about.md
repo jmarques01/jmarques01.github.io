@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a second-year combined M.S./Ph.D. student at Sungkyunkwan University (SKKU), South Korea, advised by <a href='https://www.csehong.com/'>Prof. Sungeun Hong</a> in the Artificial Intelligence and Media Lab (<a href='https://aim.skku.edu/home'>AIM Lab</a>). My research focuses on Robot Learning. I am particularly interested in topics such as Model Adaptation, Failure Recovery, and Efficient VLA design.
+I am a second-year combined M.S./Ph.D. student at Sungkyunkwan University (SKKU), South Korea, advised by <a href='https://www.csehong.com/'>Prof. Sungeun Hong</a> in the Artificial Intelligence and Media Lab (<a href='https://aim.skku.edu/home'>AIM Lab</a>). My research focuses on Robot Learning. I am particularly interested in Vision-Language-Action (VLAs), World-Action Models (WAMs), and Efficient Model Design.
 
 I’m a curious person and like to read and learn about things beyond Embodied AI. From time to time, you’ll also find me working on Efficient AI topics.
 
