@@ -6,8 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "jmarques01"
-description              : # "Combined M.S/Ph.D. student at Sungkyunkwan Univ."
+title                    : "Josep Marques"
+description              : "Josep Marques – combined M.S./Ph.D. student at Sungkyunkwan University (SKKU) working on robot learning, Vision-Language-Action models and efficient AI."
 repository               : "jmarques01/jmarques01.github.io"
 url                      : "https://jmarques01.github.io"
 baseurl                  : ""
