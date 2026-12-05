@@ -24,7 +24,7 @@ I’m a curious person and like to read and learn about things beyond Embodied A
 - 2026.08: 🎉🎉 One paper is accepted to EMNLP 2026 Findings.
 
 # 📝 Publications 
-<span style="font-size: smaller;">Equal contribution are denoted by *</span>
+<span style="font-size: smaller;">Equal contribution is denoted by *</span>
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/qa-tiger.png' alt="sym" width="100%"></div></div> -->
 <div class='paper-box-text' markdown="1">
 
@@ -34,7 +34,7 @@ I’m a curious person and like to read and learn about things beyond Embodied A
 </div>
 
 # 📑 Preprints
-<span style="font-size: smaller;">Equal contribution are denoted by *</span>
+<span style="font-size: smaller;">Equal contribution is denoted by *</span>
 <div class='paper-box-text' markdown="1">
 
 - <strong>ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models</strong> <br> Under review <br> <strong><span style="color:blue">Josep Marques<sup>&#42;</sup></span></strong>, Aecheon Jung<sup>&#42;</sup>, Woohyeok Bang, Soyun Choi, Seunggyu Kim, Taekyung Kim, Sunwoo Lee and Sungeun Hong<br>
